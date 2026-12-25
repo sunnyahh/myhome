@@ -176,6 +176,17 @@ mark {
   outline-color: var(--yellow);
 }
 
+/* ---------- 圣诞雪景层 ---------- */
+.snow {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
 /* ---------- 按钮 ---------- */
 .btn {
   display: inline-flex;
@@ -599,6 +610,37 @@ mark {
   border: var(--border);
 }
 
+.badge__hat {
+  position: absolute;
+  top: 2%;
+  left: 28%;
+  z-index: 2;
+  width: 47%;
+  height: auto;
+  pointer-events: none;
+  transform-origin: 64% 92%;
+  filter: drop-shadow(2px 3px 0 rgba(10, 10, 10, 0.85));
+  animation: hat-arrive 0.72s 0.82s var(--ease) both;
+}
+
+@keyframes hat-arrive {
+  0% {
+    opacity: 0;
+    translate: 0 -22px;
+    rotate: -9deg;
+  }
+  62% {
+    opacity: 1;
+    translate: 0 2px;
+    rotate: 2deg;
+  }
+  100% {
+    opacity: 1;
+    translate: 0 0;
+    rotate: 0deg;
+  }
+}
+
 .badge__photo img {
   width: 100%;
   height: 100%;
@@ -780,6 +822,18 @@ mark {
   letter-spacing: 0.06em;
 }
 
+.tape__group > .tape__xmas {
+  padding: 0.08em 0.42em 0.12em;
+  font-family: var(--font-sans);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  transform: rotate(-2deg);
+}
+
 @keyframes tape-scroll {
   to {
     transform: translateX(-50%);
@@ -831,6 +885,29 @@ mark {
   font-size: clamp(1rem, 1.2vw, 1.1rem);
   font-weight: 500;
   line-height: 1.85;
+}
+
+/* =========================================================
+   滚动入场（由 main.js 按需启用，无 JS 时内容始终可见）
+   ========================================================= */
+.reveal-ready [data-reveal] {
+  opacity: 0;
+  translate: 0 22px;
+}
+
+.reveal-ready [data-reveal].is-revealed {
+  animation: reveal-in 0.68s var(--ease) var(--reveal-delay, 0ms) both;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    translate: 0 22px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
 }
 
 /* =========================================================
@@ -1185,6 +1262,7 @@ mark {
   background: var(--paper);
   border: 2px solid var(--ink);
   box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.18s var(--ease), box-shadow 0.18s var(--ease);
 }
 
 .pipeline__node + .pipeline__node::before {
@@ -1416,6 +1494,7 @@ mark {
   background: var(--paper);
   border: var(--border);
   box-shadow: var(--shadow);
+  transition: transform 0.18s var(--ease), box-shadow 0.18s var(--ease);
 }
 
 .route__mark {
@@ -1923,6 +2002,21 @@ mark {
 }
 
 /* =========================================================
+   悬停微反馈（仅精确指针设备）
+   ========================================================= */
+@media (hover: hover) {
+  .route__card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 8px 8px 0 var(--ink);
+  }
+
+  .pipeline__node:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 5px 5px 0 var(--ink);
+  }
+}
+
+/* =========================================================
    动效偏好
    ========================================================= */
 @media (prefers-reduced-motion: reduce) {
@@ -1937,6 +2031,16 @@ mark {
     transition: none !important;
   }
 
+  .snow {
+    display: none !important;
+  }
+
+  .reveal-ready [data-reveal] {
+    opacity: 1 !important;
+    translate: none !important;
+    animation: none !important;
+  }
+
   .tape {
     width: 100%;
     margin-left: 0;
@@ -1949,5 +2053,20 @@ mark {
 
   .tape__group[aria-hidden="true"] {
     display: none;
+  }
+}
+
+/* =========================================================
+   打印兜底
+   ========================================================= */
+@media print {
+  .snow {
+    display: none !important;
+  }
+
+  .reveal-ready [data-reveal] {
+    opacity: 1 !important;
+    translate: none !important;
+    animation: none !important;
   }
 }

@@ -57,6 +57,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
 
   <header class="site-header" id="top">
     <div class="container site-header__inner">
@@ -131,6 +132,11 @@
                 <span class="badge__status" aria-hidden="true"></span>
               </div>
               <div class="badge__photo">
+                <svg class="badge__hat" viewBox="0 0 96 68" aria-hidden="true" focusable="false">
+                  <path d="M12 48C17 27 33 11 56 10c11-1 20 4 26 13-13-2-22 4-29 13-3 4-3 8-3 12Z" fill="#E5322D" stroke="#0A0A0A" stroke-width="4" stroke-linejoin="round"/>
+                  <circle cx="82" cy="23" r="11" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+                  <rect x="4" y="43" width="82" height="17" rx="8.5" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
+                </svg>
                 <img src="assets/浩存头像3.jpg" alt="孙莹的头像照片" width="1024" height="1024" fetchpriority="high">
               </div>
               <div class="badge__info">
@@ -159,6 +165,7 @@
       <div class="tape">
         <div class="tape__track">
           <div class="tape__group">
+            <span class="tape__xmas">圣诞快乐</span><span class="tape__star">✦</span>
             <span>Agent</span><span class="tape__star">✦</span>
             <span>RAG</span><span class="tape__star">✦</span>
             <span>LangGraph</span><span class="tape__star">✦</span>
@@ -170,6 +177,7 @@
             <span class="zh">大模型应用</span><span class="tape__star">✦</span>
           </div>
           <div class="tape__group" aria-hidden="true">
+            <span class="tape__xmas">圣诞快乐</span><span class="tape__star">✦</span>
             <span>Agent</span><span class="tape__star">✦</span>
             <span>RAG</span><span class="tape__star">✦</span>
             <span>LangGraph</span><span class="tape__star">✦</span>
@@ -187,7 +195,7 @@
     <!-- ===== 关于 ===== -->
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about__grid">
-        <div class="about__main">
+        <div class="about__main" data-reveal>
           <p class="section-tag">关于我</p>
           <h2 class="section-title" id="about-title">把技术和真实需求<br>揉在一起。</h2>
 
@@ -204,7 +212,7 @@
           </blockquote>
         </div>
 
-        <aside class="dossier" aria-label="个人档案">
+        <aside class="dossier" aria-label="个人档案" data-reveal style="--reveal-delay: 110ms">
           <div class="dossier__head">
             <span>个人档案</span>
             <span class="dossier__file">PROFILE / 001</span>
@@ -242,14 +250,14 @@
     <!-- ===== 做过的东西 ===== -->
     <section class="section projects" id="projects" aria-labelledby="projects-title">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <p class="section-tag">项目和科研</p>
           <h2 class="section-title" id="projects-title">做过的东西</h2>
           <p class="section-lead">写过代码，做过产品，也啃过硬核课题。下面这些，是已经跑起来或正在死磕的。</p>
         </div>
 
         <div class="projects__grid">
-          <article class="project project--featured" aria-labelledby="project-aifriends">
+          <article class="project project--featured" aria-labelledby="project-aifriends" data-reveal style="--reveal-delay: 70ms">
             <div class="project__body">
               <div class="project__meta">
                 <span class="chip chip--ink">主打项目</span>
@@ -307,7 +315,7 @@
           </article>
 
           <div class="projects__row">
-            <article class="project project--research" aria-labelledby="project-research">
+            <article class="project project--research" aria-labelledby="project-research" data-reveal style="--reveal-delay: 80ms">
               <div class="project__meta">
                 <span class="chip chip--yellow">进行中</span>
                 <span class="chip">交叉课题</span>
@@ -321,7 +329,7 @@
               </ul>
             </article>
 
-            <article class="project project--data" aria-labelledby="project-data">
+            <article class="project project--data" aria-labelledby="project-data" data-reveal style="--reveal-delay: 160ms">
               <div class="project__meta">
                 <span class="chip">项目实践</span>
               </div>
@@ -334,7 +342,7 @@
             </article>
           </div>
 
-          <aside class="toybox" aria-labelledby="toybox-title">
+          <aside class="toybox" aria-labelledby="toybox-title" data-reveal style="--reveal-delay: 40ms">
             <div class="toybox__head">
               <h3 id="toybox-title">本科玩具箱</h3>
               <p>从本科开始就爱折腾小项目，什么都想试试。</p>
@@ -352,14 +360,14 @@
     <!-- ===== 一路走来 ===== -->
     <section class="section journey" id="journey" aria-labelledby="journey-title">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <p class="section-tag">经历与荣誉</p>
           <h2 class="section-title" id="journey-title">一路走来</h2>
           <p class="section-lead">从江西农大的软件工程，到哈工大的计算机技术硕士。</p>
         </div>
 
         <div class="journey__grid">
-          <div class="route">
+          <div class="route" data-reveal>
             <h3 class="sub-title">求学路线</h3>
             <ol class="route__list">
               <li class="route__stop">
@@ -385,7 +393,7 @@
             </ol>
           </div>
 
-          <div class="honors">
+          <div class="honors" data-reveal style="--reveal-delay: 90ms">
             <h3 class="sub-title">荣誉墙</h3>
             <ul class="honors__grid">
               <li class="honor honor--blue">
@@ -413,19 +421,19 @@
     <!-- ===== 找到我 ===== -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <p class="section-tag">找到我</p>
-        <h2 class="section-title section-title--light" id="contact-title">聊聊 AI、产品，<br>或者任何好玩的事。</h2>
-        <p class="contact__lead">如果你想聊大模型应用、产品，或者只是想说声你好，欢迎来这两个地方找我。</p>
+        <p class="section-tag" data-reveal>找到我</p>
+        <h2 class="section-title section-title--light" id="contact-title" data-reveal style="--reveal-delay: 60ms">聊聊 AI、产品，<br>或者任何好玩的事。</h2>
+        <p class="contact__lead" data-reveal style="--reveal-delay: 110ms">如果你想聊大模型应用、产品，或者只是想说声你好，欢迎来这两个地方找我。</p>
 
         <div class="contact__links">
-          <a class="link-card" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer">
+          <a class="link-card" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer" data-reveal style="--reveal-delay: 60ms">
             <span class="link-card__eyebrow">GitHub</span>
             <span class="link-card__handle">sunnyahh</span>
             <span class="link-card__desc">代码和项目都放在这里</span>
             <span class="link-card__arrow" aria-hidden="true">↗</span>
             <span class="sr-only">（在新标签页打开）</span>
           </a>
-          <a class="link-card link-card--yellow" href="https://www.cnblogs.com/sunyingee/" target="_blank" rel="noopener noreferrer">
+          <a class="link-card link-card--yellow" href="https://www.cnblogs.com/sunyingee/" target="_blank" rel="noopener noreferrer" data-reveal style="--reveal-delay: 140ms">
             <span class="link-card__eyebrow">博客园</span>
             <span class="link-card__handle">sunyingee</span>
             <span class="link-card__desc">一些记录和想法写在这里</span>
