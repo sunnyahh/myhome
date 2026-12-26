@@ -3,7 +3,8 @@ const links = [
   // AI 工具
   { name: 'DeepSeek', url: 'https://chat.deepseek.com/', category: 'AI 工具', description: '日常问答和代码辅助', mark: 'DS', aliases: 'ds 深度求索' },
   { name: 'ChatGPT', url: 'https://chatgpt.com/', category: 'AI 工具', description: '写作、学习和编程助手', mark: 'GPT', aliases: 'OpenAI' },
-  { name: 'Muse', url: 'https://claude.ai/', category: 'AI 工具', description: '长文本阅读和代码协作', mark: 'M', aliases: 'Claude Anthropic' },
+  { name: 'Muse', url: 'https://muse.ai/', category: 'AI 工具', description: 'Meta 个人助手，整理资料与处理任务', mark: 'M', aliases: 'Meta' },
+  { name: 'Claude', url: 'https://claude.ai/', category: 'AI 工具', description: '长文本阅读和代码协作', mark: 'C', aliases: 'Anthropic' },
   { name: 'Artificial Analysis 模型榜', url: 'https://artificialanalysis.ai/models', category: 'AI 工具', description: '大模型能力与价格对比', mark: 'AA', aliases: 'LLM' },
   { name: 'Artificial Analysis Coding Agents', url: 'https://artificialanalysis.ai/agents/coding-agents', category: 'AI 工具', description: '编程 Agent 评测对比', mark: '>_', aliases: '编程榜' },
   { name: 'Gemini', url: 'https://gemini.google.com/', category: 'AI 工具', description: '多模态问答与资料分析', mark: 'G', aliases: '谷歌' },
