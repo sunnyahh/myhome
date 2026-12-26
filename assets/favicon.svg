@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="孙莹的个人主页">
-  <rect x="2" y="2" width="60" height="60" fill="#1E4BFF" stroke="#0A0A0A" stroke-width="4"/>
-  <rect x="9" y="9" width="46" height="46" fill="none" stroke="#FFD400" stroke-width="0"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="27" letter-spacing="-1" fill="#FFD400">SY</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g stroke="#000" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#ffe135" d="M32 2l6 9 10-5 1 11 11 1-5 9 7 7-10 5 3 11-11-1-4 11-9-7-9 7-3-11-11 1 4-11-10-6 8-8-5-9 11-1 2-10 9 6Z"/>
+    <path d="M26 24v6m12-6v6M21 35q11 16 22 0" fill="none"/>
+  </g>
 </svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="github" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.23c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.02 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.1 11.1 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.25c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M3 12H21M13 4l8 8-8 8" stroke="currentColor" fill="none" stroke-width="2.7"/>
+  </symbol>
+  <symbol id="out" viewBox="0 0 24 24">
+    <path d="M4 20 20 4M5 4h15v15" stroke="currentColor" fill="none" stroke-width="2.7"/>
+  </symbol>
+  <symbol id="chat" viewBox="0 0 24 24">
+    <path d="M2 3H22V17H11L5 22V17H2Z M6 8h12M6 12h8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  </symbol>
+  <symbol id="search" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="10" cy="10" r="7.4"/><path d="m15.5 15.5 7 7"/></g>
+  </symbol>
+  <symbol id="projects" viewBox="0 0 64 64">
+    <g stroke="#000" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M4 51V11h19l6 7h26v33Z" fill="#ff9b27"/>
+      <path d="M11 42V23h39v19Z" fill="white"/>
+      <path d="M4 54 13 29h48l-9 25Z" fill="#ffe135"/>
+      <path d="M21 36h13" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="links" viewBox="0 0 64 64">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m26 22 9-9a12 12 0 0 1 17 17l-9 9m-22-14-9 9a12 12 0 0 0 17 17l9-9M23 41l18-18" stroke="#000" stroke-width="14"/>
+      <path d="m26 22 9-9a12 12 0 0 1 17 17l-9 9m-22-14-9 9a12 12 0 0 0 17 17l9-9M23 41l18-18" stroke="#fff" stroke-width="7"/>
+    </g>
+  </symbol>
+  <symbol id="about" viewBox="0 0 64 64">
+    <g stroke="#000" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M4 14h56v39H4Z" fill="#fff"/>
+      <path d="M23 8h18v12H23Z" fill="#ff71ba"/>
+      <circle cx="21" cy="31" r="6" fill="#c6a2ff"/>
+      <path d="M11 46q1-10 10-10t10 10Z" fill="#c6a2ff"/>
+      <path d="M36 31H53M36 39h13"/>
+    </g>
+  </symbol>
+  <symbol id="spark" viewBox="0 0 64 64">
+    <path d="M32 3Q35 28 61 32Q35 35 32 61Q29 35 3 32Q29 28 32 3Z" fill="currentColor" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="flower" viewBox="0 0 100 100">
+    <g stroke="#000" stroke-width="3.5">
+      <path d="M35 21C34-3 66-3 65 21C81 3 103 26 79 36C104 35 104 66 80 65C98 81 75 104 64 79C66 105 34 105 35 79C19 99-3 75 21 64C-3 66-3 34 21 35C3 19 25-3 35 21Z" fill="#bf94ff" stroke-linejoin="round"/>
+      <circle cx="50" cy="50" r="23" fill="#ffe135"/>
+      <path d="M43 42v6m13-6v6m-17 6q11 15 22 0" stroke-linecap="round" fill="none"/>
+    </g>
+  </symbol>
+</svg>

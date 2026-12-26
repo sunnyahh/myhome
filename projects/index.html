@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作品 | 孙莹 · SUNYING</title>
+  <meta name="description" content="孙莹的作品集，包括 AIFriends 角色对话系统、推荐系统、数据挖掘、交叉科研和本科小项目。">
+  <meta name="author" content="孙莹">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FFE135">
+  <meta name="color-scheme" content="light">
+
+  <link rel="canonical" href="https://sunnyying.cn/projects/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="孙莹的个人主页">
+  <meta property="og:title" content="作品 | 孙莹 · SUNYING">
+  <meta property="og:description" content="孙莹的作品集，包括 AIFriends 角色对话系统、推荐系统、数据挖掘、交叉科研和本科小项目。">
+  <meta property="og:url" content="https://sunnyying.cn/projects/">
+  <meta property="og:image" content="https://sunnyying.cn/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="孙莹的个人主页封面：黄蓝撞色的新粗野主义设计，写着“孙莹 · 准工程师 · Agent × RAG”">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="作品 | 孙莹 · SUNYING">
+  <meta name="twitter:description" content="孙莹的作品集，包括 AIFriends 角色对话系统、推荐系统、数据挖掘、交叉科研和本科小项目。">
+  <meta name="twitter:image" content="https://sunnyying.cn/assets/og-cover.png">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="logo" href="/" aria-label="SUNYING 首页">
+        <img src="/assets/favicon.svg" width="44" height="44" alt="">SUNYING
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="/">首页</a>
+        <a class="site-nav__link" href="/projects/" aria-current="page">作品</a>
+        <a class="site-nav__link" href="/links/">链接</a>
+        <a class="site-nav__link" href="/about/">关于我</a>
+      </nav>
+      <a class="btn site-header__cta" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#out"/></svg>
+        <span class="sr-only">（在新标签页打开）</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="page-heading">
+      <svg class="illustration" aria-hidden="true"><use href="/assets/icons.svg#projects"/></svg>
+      <h1>作品集</h1>
+      <span aria-hidden="true">PROJECTS</span>
+    </div>
+    <div class="projects__grid">
+      <article class="project project--featured" aria-labelledby="project-aifriends" data-reveal style="--reveal-delay: 70ms">
+        <div class="project__body">
+          <div class="project__meta">
+            <span class="chip chip--ink">主打项目</span>
+            <span class="chip">Agent</span>
+            <span class="chip">RAG</span>
+          </div>
+          <h2 class="project__title project__title--xl" id="project-aifriends">AIFriends</h2>
+          <p class="project__subtitle">支持语音与长期记忆的角色对话系统</p>
+          <p class="project__desc">你可以直接和角色说话。系统用 LangGraph 编排对话，通过向量检索找回之前聊过的内容，再用流式输出让回复一点点冒出来。</p>
+          <ul class="tags" aria-label="用到的技术">
+            <li>LangGraph</li>
+            <li>向量检索</li>
+            <li>流式输出</li>
+            <li>语音交互</li>
+            <li>长期记忆</li>
+          </ul>
+        </div>
+
+        <div class="pipeline" role="group" aria-label="AIFriends 对话流程示意">
+          <div class="pipeline__bar" aria-hidden="true">
+            <span class="pipeline__dots"><i></i><i></i><i></i></span>
+            <span>AIFriends · 对话流程</span>
+          </div>
+          <ol class="pipeline__flow">
+            <li class="pipeline__node">
+              <span class="pipeline__idx" aria-hidden="true">01</span>
+              <div>
+                <strong>语音输入</strong>
+                <small>用户开口说话</small>
+              </div>
+            </li>
+            <li class="pipeline__node">
+              <span class="pipeline__idx" aria-hidden="true">02</span>
+              <div>
+                <strong>LangGraph 编排</strong>
+                <small>决定这一轮怎么聊</small>
+              </div>
+            </li>
+            <li class="pipeline__node">
+              <span class="pipeline__idx" aria-hidden="true">03</span>
+              <div>
+                <strong>向量检索</strong>
+                <small>翻出长期记忆</small>
+              </div>
+            </li>
+            <li class="pipeline__node">
+              <span class="pipeline__idx" aria-hidden="true">04</span>
+              <div>
+                <strong>流式输出</strong>
+                <small>回复一点点冒出来</small>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="project project--research" aria-labelledby="project-research" data-reveal style="--reveal-delay: 80ms">
+        <div class="project__meta">
+          <span class="chip chip--yellow">进行中</span>
+          <span class="chip">交叉课题</span>
+        </div>
+        <h2 class="project__title" id="project-research">肿瘤体细胞变异检测<br>与抗体生成</h2>
+        <p class="project__desc">我正在研究这两个交叉课题，尝试把数据挖掘和 AI 用到其中。</p>
+      </article>
+
+      <article class="project project--data" aria-labelledby="project-data" data-reveal style="--reveal-delay: 160ms">
+        <div class="project__meta">
+          <span class="chip">项目实践</span>
+        </div>
+        <h2 class="project__title" id="project-data">推荐系统与数据挖掘</h2>
+        <p class="project__desc">做过推荐系统和数据挖掘，试着从数据里找规律，再把规律变成能用的东西。</p>
+      </article>
+
+      <aside class="toybox" aria-labelledby="toybox-title" data-reveal style="--reveal-delay: 40ms">
+        <div class="toybox__head">
+          <h2 id="toybox-title">本科玩具箱</h2>
+          <p>从本科开始就爱折腾小项目，什么都想试试。</p>
+        </div>
+        <ul class="toybox__items">
+          <li class="toy toy--yellow">迷宫游戏</li>
+          <li class="toy toy--paper">格斗游戏</li>
+          <li class="toy toy--sky">校园导航</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__brand">© <span id="year">2026</span> 孙莹</p>
+      <p class="site-footer__motto">少即是多，快即是慢。</p>
+      <div class="site-footer__meta">
+        <a href="https://www.cnblogs.com/sunyingee/" target="_blank" rel="noopener noreferrer">博客园 ↗</a>
+        <a href="#main">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

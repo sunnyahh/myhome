@@ -7,11 +7,10 @@
   <meta name="description" content="孙莹，哈尔滨工业大学计算学部计算机技术硕士在读，一名往大模型应用开发方向狂奔的准工程师。专注 Agent 与 RAG，做过 AIFriends 角色对话系统，也折腾推荐系统、数据挖掘和交叉科研课题。">
   <meta name="author" content="孙莹">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#FFD400">
+  <meta name="theme-color" content="#FFE135">
   <meta name="color-scheme" content="light">
 
-  <!-- 部署后请把下面 canonical、og:url、og:image 与 JSON-LD 中的域名换成正式线上地址 -->
-  <link rel="canonical" href="https://sunnyahh.github.io/myhome/">
+  <link rel="canonical" href="https://sunnyying.cn/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -19,8 +18,8 @@
   <meta property="og:site_name" content="孙莹的个人主页">
   <meta property="og:title" content="孙莹 | 哈工大计算机技术硕士在读 · 大模型应用开发">
   <meta property="og:description" content="把技术和真实需求揉在一起。Agent / RAG 方向，做过 AIFriends 角色对话系统，也折腾推荐系统、数据挖掘与交叉科研课题。">
-  <meta property="og:url" content="https://sunnyahh.github.io/myhome/">
-  <meta property="og:image" content="https://sunnyahh.github.io/myhome/assets/og-cover.png">
+  <meta property="og:url" content="https://sunnyying.cn/">
+  <meta property="og:image" content="https://sunnyying.cn/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="孙莹的个人主页封面：黄蓝撞色的新粗野主义设计，写着“孙莹 · 准工程师 · Agent × RAG”">
@@ -29,20 +28,20 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="孙莹 | 哈工大计算机技术硕士在读 · 大模型应用开发">
   <meta name="twitter:description" content="把技术和真实需求揉在一起。Agent / RAG 方向，做过 AIFriends 角色对话系统，也折腾推荐系统、数据挖掘与交叉科研课题。">
-  <meta name="twitter:image" content="https://sunnyahh.github.io/myhome/assets/og-cover.png">
+  <meta name="twitter:image" content="https://sunnyying.cn/assets/og-cover.png">
 
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script src="main.js" defer></script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "孙莹",
-    "url": "https://sunnyahh.github.io/myhome/",
+    "url": "https://sunnyying.cn/",
     "alumniOf": [
       { "@type": "CollegeOrUniversity", "name": "哈尔滨工业大学" },
       { "@type": "CollegeOrUniversity", "name": "江西农业大学" }
@@ -57,392 +56,83 @@
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
-  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
 
   <header class="site-header" id="top">
     <div class="container site-header__inner">
-      <a class="logo" href="#top" aria-label="孙莹的个人主页，回到顶部">
-        <span class="logo__mark" aria-hidden="true">SY.</span>
-        <span class="logo__text">孙莹</span>
+      <a class="logo" href="/" aria-label="SUNYING 首页">
+        <img src="/assets/favicon.svg" width="44" height="44" alt="">SUNYING
       </a>
-
-      <nav class="site-nav" aria-label="主导航">
-        <ul class="site-nav__list">
-          <li><a class="site-nav__link" href="#about">关于我</a></li>
-          <li><a class="site-nav__link" href="#projects">做过的东西</a></li>
-          <li><a class="site-nav__link" href="#journey">一路走来</a></li>
-          <li><a class="site-nav__link" href="#contact">找到我</a></li>
-        </ul>
-      </nav>
-
-      <a class="btn btn--small btn--blue site-header__cta" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer">
-        GitHub <span aria-hidden="true">↗</span><span class="sr-only">（在新标签页打开）</span>
-      </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开导航菜单">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
         <span></span><span></span><span></span>
       </button>
-    </div>
-
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <nav aria-label="移动端导航">
-        <ul class="mobile-menu__list">
-          <li><a class="mobile-menu__link" href="#about">关于我</a></li>
-          <li><a class="mobile-menu__link" href="#projects">做过的东西</a></li>
-          <li><a class="mobile-menu__link" href="#journey">一路走来</a></li>
-          <li><a class="mobile-menu__link" href="#contact">找到我</a></li>
-        </ul>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="site-nav__link" href="/" aria-current="page">首页</a>
+        <a class="site-nav__link" href="/projects/">作品</a>
+        <a class="site-nav__link" href="/links/">链接</a>
+        <a class="site-nav__link" href="/about/">关于我</a>
       </nav>
-      <div class="mobile-menu__footer">
-        <a class="btn btn--lg mobile-menu__cta" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer">
-          GitHub 主页 <span aria-hidden="true">↗</span><span class="sr-only">（在新标签页打开）</span>
-        </a>
-      </div>
+      <a class="btn site-header__cta" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#github"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#out"/></svg>
+        <span class="sr-only">（在新标签页打开）</span>
+      </a>
     </div>
   </header>
 
-  <main id="main">
-    <!-- ===== Hero ===== -->
+  <main id="main" class="container">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero__inner">
-        <div class="hero__copy">
-          <p class="hero__hello"><span aria-hidden="true">👋</span> 人类朋友，你好</p>
-          <h1 class="hero__title" id="hero-title">
-            <span class="hero__title-small">我是</span>
-            <span class="hero__name">孙莹</span>
-          </h1>
-          <p class="hero__role">哈工大计算学部 · 计算机技术硕士在读</p>
-          <p class="hero__tagline">一名正在往大模型应用开发方向狂奔的<strong>准工程师</strong>。写代码、做产品，也琢磨怎么让 AI 真正帮人干活，而不是只会聊天。</p>
-          <div class="hero__actions">
-            <a class="btn btn--blue btn--lg" href="#projects">看看我做过的东西 <span aria-hidden="true">↓</span></a>
-            <a class="btn btn--paper btn--lg" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer">去 GitHub 看看 <span aria-hidden="true">↗</span><span class="sr-only">（在新标签页打开）</span></a>
-          </div>
-          <ul class="hero__facts" aria-label="关键词">
-            <li>方向 · Agent / RAG</li>
-            <li>常用 · Python / TypeScript / Vue</li>
-          </ul>
+      <div class="hero__copy">
+        <p class="hero__hello"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#spark"/></svg> 大模型应用开发</p>
+        <h1 class="hero__title" id="hero-title">人类朋友，你好<span class="comma">，</span><br>我是<span class="hero__name">孙莹</span><svg class="glint" aria-hidden="true"><use href="/assets/icons.svg#spark"/></svg></h1>
+        <p class="hero__role">哈工大计算学部 · 计算机技术硕士在读</p>
+        <p class="hero__motto">少即是多，快即是慢。</p>
+        <div class="hero__actions">
+          <a class="btn btn--pink" href="/projects/">查看作品 <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a>
+          <a class="btn" href="/about/#contact"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chat"/></svg> 联系我</a>
         </div>
+      </div>
 
-        <div class="hero__visual">
-          <div class="badge-wrap">
-            <div class="badge" role="group" aria-label="孙莹的准工程师工牌">
-              <span class="badge__slot" aria-hidden="true"></span>
-              <div class="badge__top">
-                <span>准工程师工作证</span>
-                <span class="badge__status" aria-hidden="true"></span>
-              </div>
-              <div class="badge__photo">
-                <svg class="badge__hat" viewBox="0 0 96 68" aria-hidden="true" focusable="false">
-                  <path d="M12 48C17 27 33 11 56 10c11-1 20 4 26 13-13-2-22 4-29 13-3 4-3 8-3 12Z" fill="#E5322D" stroke="#0A0A0A" stroke-width="4" stroke-linejoin="round"/>
-                  <circle cx="82" cy="23" r="11" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
-                  <rect x="4" y="43" width="82" height="17" rx="8.5" fill="#FFFDF5" stroke="#0A0A0A" stroke-width="4"/>
-                </svg>
-                <img src="assets/浩存头像3.jpg" alt="孙莹的头像照片" width="1024" height="1024" fetchpriority="high">
-              </div>
-              <div class="badge__info">
-                <div class="badge__row">
-                  <div>
-                    <p class="badge__name">孙莹</p>
-                    <p class="badge__school">哈尔滨工业大学 · 计算学部<br>计算机技术硕士在读</p>
-                  </div>
-                  <span class="badge__stamp" aria-hidden="true">在读</span>
-                </div>
-                <div class="badge__code" aria-hidden="true">
-                  <span class="badge__barcode"></span>
-                  <span class="badge__id">NO. SUNNYAHH</span>
-                </div>
-              </div>
+      <div class="hero__visual">
+        <svg class="doodle" viewBox="0 0 134 86" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 77C30 82 80 50 57 28C38 10 21 69 77 59Q109 54 126 9M102 19L127 7L129 34"/>
+        </svg>
+        <svg class="spark spark--blue" aria-hidden="true"><use href="/assets/icons.svg#spark"/></svg>
+        <svg class="spark spark--white" aria-hidden="true"><use href="/assets/icons.svg#spark"/></svg>
+        <div class="badge-wrap">
+          <div class="badge">
+            <div class="badge__photo">
+              <img src="/assets/浩存头像3.jpg" alt="孙莹的头像" width="1024" height="1024" fetchpriority="high">
             </div>
-            <span class="sticker sticker--agent">Agent × RAG</span>
-            <span class="sticker sticker--status">施工中</span>
+            <div class="badge__code" aria-hidden="true">
+              <span class="badge__barcode"></span>
+              <span class="badge__id">NO. SUNNYAHH</span>
+            </div>
           </div>
+          <svg class="flower" aria-hidden="true"><use href="/assets/icons.svg#flower"/></svg>
+          <span class="sticker">Agent × RAG</span>
         </div>
       </div>
     </section>
 
-    <!-- ===== 警示带跑马灯 ===== -->
-    <div class="tape-wrap" aria-hidden="true">
-      <div class="tape">
-        <div class="tape__track">
-          <div class="tape__group">
-            <span class="tape__xmas">圣诞快乐</span><span class="tape__star">✦</span>
-            <span>Agent</span><span class="tape__star">✦</span>
-            <span>RAG</span><span class="tape__star">✦</span>
-            <span>LangGraph</span><span class="tape__star">✦</span>
-            <span class="zh">向量检索</span><span class="tape__star">✦</span>
-            <span class="zh">流式输出</span><span class="tape__star">✦</span>
-            <span>Python</span><span class="tape__star">✦</span>
-            <span>TypeScript</span><span class="tape__star">✦</span>
-            <span>Vue</span><span class="tape__star">✦</span>
-            <span class="zh">大模型应用</span><span class="tape__star">✦</span>
-          </div>
-          <div class="tape__group" aria-hidden="true">
-            <span class="tape__xmas">圣诞快乐</span><span class="tape__star">✦</span>
-            <span>Agent</span><span class="tape__star">✦</span>
-            <span>RAG</span><span class="tape__star">✦</span>
-            <span>LangGraph</span><span class="tape__star">✦</span>
-            <span class="zh">向量检索</span><span class="tape__star">✦</span>
-            <span class="zh">流式输出</span><span class="tape__star">✦</span>
-            <span>Python</span><span class="tape__star">✦</span>
-            <span>TypeScript</span><span class="tape__star">✦</span>
-            <span>Vue</span><span class="tape__star">✦</span>
-            <span class="zh">大模型应用</span><span class="tape__star">✦</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== 关于 ===== -->
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="container about__grid">
-        <div class="about__main" data-reveal>
-          <p class="section-tag">关于我</p>
-          <h2 class="section-title" id="about-title">把技术和真实需求<br>揉在一起。</h2>
-
-          <div class="about__text">
-            <p>我叫孙莹，哈尔滨工业大学计算学部计算机技术硕士在读，也是一名正在往大模型应用开发方向狂奔的准工程师。</p>
-            <p>我喜欢把技术和真实需求揉在一起：<mark class="hl hl--yellow">写代码</mark>、<mark class="hl hl--blue">做产品</mark>，也琢磨怎么让 AI 真正帮人干活，而不是只会聊天。</p>
-            <p>本科是江西农业大学软件工程科班出身。现在主要用 Python、TypeScript 和 Vue 做开发，方向是 <strong>Agent</strong> 和 <strong>RAG</strong>——做过支持语音和长期记忆的角色对话系统 AIFriends，玩过 LangGraph 编排、向量检索和流式输出；也做过推荐系统、数据挖掘，正在啃肿瘤体细胞变异检测和抗体生成这种硬核交叉课题。</p>
-            <p>从本科开始我就喜欢折腾小项目，迷宫游戏、格斗游戏、校园导航，什么都想试试。现在，我更想把专业能力变成真正有人用的产品，顺便在科研和工程之间找到自己的位置。</p>
-          </div>
-
-          <blockquote class="motto">
-            <p class="motto__text">“少即是多，快即是慢。”</p>
-            <footer class="motto__by">—— 我喜欢的句子</footer>
-          </blockquote>
-        </div>
-
-        <aside class="dossier" aria-label="个人档案" data-reveal style="--reveal-delay: 110ms">
-          <div class="dossier__head">
-            <span>个人档案</span>
-            <span class="dossier__file">PROFILE / 001</span>
-          </div>
-          <dl class="dossier__list">
-            <div class="dossier__item">
-              <dt>姓名</dt>
-              <dd>孙莹</dd>
-            </div>
-            <div class="dossier__item">
-              <dt>现在</dt>
-              <dd>哈工大计算学部<br>计算机技术硕士在读</dd>
-            </div>
-            <div class="dossier__item">
-              <dt>本科</dt>
-              <dd>江西农业大学<br>软件工程</dd>
-            </div>
-            <div class="dossier__item">
-              <dt>方向</dt>
-              <dd>Agent · RAG</dd>
-            </div>
-            <div class="dossier__item">
-              <dt>常用</dt>
-              <dd>Python · TypeScript · Vue</dd>
-            </div>
-            <div class="dossier__item">
-              <dt>状态</dt>
-              <dd><span class="status-dot" aria-hidden="true"></span>正在往大模型应用开发狂奔</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ===== 做过的东西 ===== -->
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="section-tag">项目和科研</p>
-          <h2 class="section-title" id="projects-title">做过的东西</h2>
-          <p class="section-lead">写过代码，做过产品，也啃过硬核课题。下面这些，是已经跑起来或正在死磕的。</p>
-        </div>
-
-        <div class="projects__grid">
-          <article class="project project--featured" aria-labelledby="project-aifriends" data-reveal style="--reveal-delay: 70ms">
-            <div class="project__body">
-              <div class="project__meta">
-                <span class="chip chip--ink">主打项目</span>
-                <span class="chip">Agent</span>
-                <span class="chip">RAG</span>
-              </div>
-              <h3 class="project__title project__title--xl" id="project-aifriends">AIFriends</h3>
-              <p class="project__subtitle">支持语音与长期记忆的角色对话系统</p>
-              <p class="project__desc">一个能听懂声音、记得住你的角色对话系统。用 LangGraph 编排对话，结合向量检索调取长期记忆，再用流式输出让回复一点点冒出来。</p>
-              <ul class="tags" aria-label="用到的技术">
-                <li>LangGraph</li>
-                <li>向量检索</li>
-                <li>流式输出</li>
-                <li>语音交互</li>
-                <li>长期记忆</li>
-              </ul>
-            </div>
-
-            <div class="pipeline" role="group" aria-label="AIFriends 对话流程示意">
-              <div class="pipeline__bar" aria-hidden="true">
-                <span class="pipeline__dots"><i></i><i></i><i></i></span>
-                <span>AIFriends · 对话流程</span>
-              </div>
-              <ol class="pipeline__flow">
-                <li class="pipeline__node">
-                  <span class="pipeline__idx" aria-hidden="true">01</span>
-                  <div>
-                    <strong>语音输入</strong>
-                    <small>用户开口说话</small>
-                  </div>
-                </li>
-                <li class="pipeline__node">
-                  <span class="pipeline__idx" aria-hidden="true">02</span>
-                  <div>
-                    <strong>LangGraph 编排</strong>
-                    <small>决定这一轮怎么聊</small>
-                  </div>
-                </li>
-                <li class="pipeline__node">
-                  <span class="pipeline__idx" aria-hidden="true">03</span>
-                  <div>
-                    <strong>向量检索</strong>
-                    <small>翻出长期记忆</small>
-                  </div>
-                </li>
-                <li class="pipeline__node">
-                  <span class="pipeline__idx" aria-hidden="true">04</span>
-                  <div>
-                    <strong>流式输出</strong>
-                    <small>回复一点点冒出来</small>
-                  </div>
-                </li>
-              </ol>
-            </div>
-          </article>
-
-          <div class="projects__row">
-            <article class="project project--research" aria-labelledby="project-research" data-reveal style="--reveal-delay: 80ms">
-              <div class="project__meta">
-                <span class="chip chip--yellow">进行中</span>
-                <span class="chip">交叉课题</span>
-              </div>
-              <h3 class="project__title" id="project-research">肿瘤体细胞变异检测<br>× 抗体生成</h3>
-              <p class="project__desc">正在啃的硬核交叉课题：一边是肿瘤体细胞变异检测，一边是抗体生成。把数据挖掘和 AI 带进真正硬核的问题里。</p>
-              <p class="project__status"><span class="status-dot" aria-hidden="true"></span>正在啃 · 持续进行中</p>
-              <ul class="tags" aria-label="课题关键词">
-                <li>肿瘤体细胞变异检测</li>
-                <li>抗体生成</li>
-              </ul>
-            </article>
-
-            <article class="project project--data" aria-labelledby="project-data" data-reveal style="--reveal-delay: 160ms">
-              <div class="project__meta">
-                <span class="chip">项目实践</span>
-              </div>
-              <h3 class="project__title" id="project-data">推荐系统<br>× 数据挖掘</h3>
-              <p class="project__desc">做过推荐系统和数据挖掘：从数据里找规律，再把规律变成能用的东西。</p>
-              <ul class="tags" aria-label="关键词">
-                <li>推荐系统</li>
-                <li>数据挖掘</li>
-              </ul>
-            </article>
-          </div>
-
-          <aside class="toybox" aria-labelledby="toybox-title" data-reveal style="--reveal-delay: 40ms">
-            <div class="toybox__head">
-              <h3 id="toybox-title">本科玩具箱</h3>
-              <p>从本科开始就爱折腾小项目，什么都想试试。</p>
-            </div>
-            <ul class="toybox__items">
-              <li class="toy toy--yellow">迷宫游戏</li>
-              <li class="toy toy--paper">格斗游戏</li>
-              <li class="toy toy--sky">校园导航</li>
-            </ul>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 一路走来 ===== -->
-    <section class="section journey" id="journey" aria-labelledby="journey-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="section-tag">经历与荣誉</p>
-          <h2 class="section-title" id="journey-title">一路走来</h2>
-          <p class="section-lead">从江西农大的软件工程，到哈工大的计算机技术硕士。</p>
-        </div>
-
-        <div class="journey__grid">
-          <div class="route" data-reveal>
-            <h3 class="sub-title">求学路线</h3>
-            <ol class="route__list">
-              <li class="route__stop">
-                <span class="route__stage">本科</span>
-                <div class="route__card">
-                  <span class="route__mark route__mark--blue" aria-hidden="true">本</span>
-                  <div>
-                    <p class="route__school">江西农业大学</p>
-                    <p class="route__detail">软件工程</p>
-                  </div>
-                </div>
-              </li>
-              <li class="route__stop">
-                <span class="route__stage">现在</span>
-                <div class="route__card">
-                  <span class="route__mark" aria-hidden="true">硕</span>
-                  <div>
-                    <p class="route__school">哈尔滨工业大学</p>
-                    <p class="route__detail">计算学部 · 计算机技术 · 硕士在读</p>
-                  </div>
-                </div>
-              </li>
-            </ol>
-          </div>
-
-          <div class="honors" data-reveal style="--reveal-delay: 90ms">
-            <h3 class="sub-title">荣誉墙</h3>
-            <ul class="honors__grid">
-              <li class="honor honor--blue">
-                <span class="honor__value">×3</span>
-                <span class="honor__label">国家励志奖学金</span>
-              </li>
-              <li class="honor">
-                <span class="honor__value honor__value--zh">省二</span>
-                <span class="honor__label">蓝桥杯 · 省赛二等奖</span>
-              </li>
-              <li class="honor">
-                <span class="honor__value honor__value--zh">中级</span>
-                <span class="honor__label">软考中级</span>
-              </li>
-              <li class="honor">
-                <span class="honor__value">533</span>
-                <span class="honor__label">英语六级 CET-6</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 找到我 ===== -->
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <p class="section-tag" data-reveal>找到我</p>
-        <h2 class="section-title section-title--light" id="contact-title" data-reveal style="--reveal-delay: 60ms">聊聊 AI、产品，<br>或者任何好玩的事。</h2>
-        <p class="contact__lead" data-reveal style="--reveal-delay: 110ms">如果你想聊大模型应用、产品，或者只是想说声你好，欢迎来这两个地方找我。</p>
-
-        <div class="contact__links">
-          <a class="link-card" href="https://github.com/sunnyahh" target="_blank" rel="noopener noreferrer" data-reveal style="--reveal-delay: 60ms">
-            <span class="link-card__eyebrow">GitHub</span>
-            <span class="link-card__handle">sunnyahh</span>
-            <span class="link-card__desc">代码和项目都放在这里</span>
-            <span class="link-card__arrow" aria-hidden="true">↗</span>
-            <span class="sr-only">（在新标签页打开）</span>
-          </a>
-          <a class="link-card link-card--yellow" href="https://www.cnblogs.com/sunyingee/" target="_blank" rel="noopener noreferrer" data-reveal style="--reveal-delay: 140ms">
-            <span class="link-card__eyebrow">博客园</span>
-            <span class="link-card__handle">sunyingee</span>
-            <span class="link-card__desc">一些记录和想法写在这里</span>
-            <span class="link-card__arrow" aria-hidden="true">↗</span>
-            <span class="sr-only">（在新标签页打开）</span>
-          </a>
-        </div>
-      </div>
-    </section>
+    <nav class="shortcuts" aria-label="探索网站">
+      <a class="shortcut" href="/projects/">
+        <svg class="illustration" aria-hidden="true"><use href="/assets/icons.svg#projects"/></svg>
+        <svg class="shortcut__arrow" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>
+        <strong>作品集</strong>
+        <span>AIFriends 与科研课题</span>
+      </a>
+      <a class="shortcut" href="/links/">
+        <svg class="illustration" aria-hidden="true"><use href="/assets/icons.svg#links"/></svg>
+        <svg class="shortcut__arrow" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>
+        <strong>常用链接</strong>
+        <span>GitHub 与博客园</span>
+      </a>
+      <a class="shortcut" href="/about/">
+        <svg class="illustration" aria-hidden="true"><use href="/assets/icons.svg#about"/></svg>
+        <svg class="shortcut__arrow" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>
+        <strong>关于我</strong>
+        <span>经历、荣誉与联系方式</span>
+      </a>
+    </nav>
   </main>
 
   <footer class="site-footer">
@@ -450,8 +140,8 @@
       <p class="site-footer__brand">© <span id="year">2026</span> 孙莹</p>
       <p class="site-footer__motto">少即是多，快即是慢。</p>
       <div class="site-footer__meta">
-        <p>原生 HTML / CSS / JS 手写</p>
-        <a href="#top">回到顶部 ↑</a>
+        <a href="https://www.cnblogs.com/sunyingee/" target="_blank" rel="noopener noreferrer">博客园 ↗</a>
+        <a href="#main">回到顶部 ↑</a>
       </div>
     </div>
   </footer>
