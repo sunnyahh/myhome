@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>链接 | 孙莹 · SUNYING</title>
-  <meta name="description" content="孙莹的常用链接，按分类或关键词查找 GitHub 和博客园。">
+  <meta name="description" content="孙莹的常用链接，查找 AI 工具、开发学习、刷题求职、学校和我的服务。">
   <meta name="author" content="孙莹">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#FFE135">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="孙莹的个人主页">
   <meta property="og:title" content="链接 | 孙莹 · SUNYING">
-  <meta property="og:description" content="孙莹的常用链接，按分类或关键词查找 GitHub 和博客园。">
+  <meta property="og:description" content="孙莹的常用链接，查找 AI 工具、开发学习、刷题求职、学校和我的服务。">
   <meta property="og:url" content="https://sunnyying.cn/links/">
   <meta property="og:image" content="https://sunnyying.cn/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
@@ -27,13 +27,14 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="链接 | 孙莹 · SUNYING">
-  <meta name="twitter:description" content="孙莹的常用链接，按分类或关键词查找 GitHub 和博客园。">
+  <meta name="twitter:description" content="孙莹的常用链接，查找 AI 工具、开发学习、刷题求职、学校和我的服务。">
   <meta name="twitter:image" content="https://sunnyying.cn/assets/og-cover.png">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/links/links.css">
   <script src="/main.js" defer></script>
   <script src="/links/links.js" defer></script>
 </head>
@@ -62,29 +63,48 @@
   </header>
 
   <main id="main" class="container">
-    <div class="page-heading">
-      <svg class="illustration" aria-hidden="true"><use href="/assets/icons.svg#links"/></svg>
-      <h1>常用链接</h1>
-      <span aria-hidden="true">LINKS</span>
-    </div>
-    <div class="tools" role="search">
-      <label class="search">
+    <div class="directory-head">
+      <div class="page-heading">
+        <svg class="illustration" aria-hidden="true"><use href="/assets/icons.svg#links"/></svg>
+        <h1>常用链接</h1>
+        <span aria-hidden="true">LINKS</span>
+      </div>
+      <label class="search" role="search">
         <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#search"/></svg>
-        <input type="search" id="search" aria-label="搜索链接" placeholder="搜索名称、描述或网址…" autocomplete="off">
+        <input type="search" id="search" aria-label="搜索链接" aria-keyshortcuts="/" placeholder="搜索名称、分类、介绍或域名" autocomplete="off" enterkeyhint="go">
+        <kbd aria-hidden="true">/</kbd>
       </label>
-      <div class="filters" role="group" aria-label="链接分类"></div>
     </div>
-    <p id="count" role="status"></p>
-    <div id="results" class="contact__links"></div>
+    <div class="filters" role="group" aria-label="链接分类"></div>
+    <div class="result-bar">
+      <p id="count" role="status"></p>
+      <select id="order" aria-label="链接排序">
+        <option value="stars">收藏优先</option>
+        <option value="recent">最近访问优先</option>
+        <option value="default">默认顺序</option>
+      </select>
+    </div>
+    <div id="results"></div>
     <button type="button" class="btn" id="reset" hidden>清空搜索和筛选</button>
     <template id="link-template">
-      <a class="link-card" target="_blank" rel="noopener noreferrer">
-        <span class="link-card__eyebrow"></span>
-        <span class="link-card__handle"></span>
-        <span class="link-card__desc"></span>
-        <span class="link-card__arrow" aria-hidden="true">↗</span>
-        <span class="sr-only">（在新标签页打开）</span>
-      </a>
+      <article class="bookmark">
+        <a class="link-card" target="_blank" rel="noopener noreferrer">
+          <span class="card-meta">
+            <span class="monogram" aria-hidden="true"></span>
+            <span class="category"></span>
+          </span>
+          <h2 class="card-name"></h2>
+          <p class="summary"></p>
+          <span class="destination">
+            <span class="domain"></span>
+            <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#out"/></svg>
+          </span>
+          <span class="sr-only">（在新标签页打开）</span>
+        </a>
+        <button class="star" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.4 7 1-5 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5-5 7-1Z"/></svg>
+        </button>
+      </article>
     </template>
     <noscript>请启用 JavaScript 搜索链接，也可直接访问<a href="/about/#contact">联系方式</a>。</noscript>
   </main>
